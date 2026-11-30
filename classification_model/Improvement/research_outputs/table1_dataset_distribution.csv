@@ -1,0 +1,6 @@
+GradeClass,Deskripsi Kategori,Total Sampel,Proporsi (%),Train Awal (80%),Test Uji (20%)
+0.0,0.0 (Grade A: GPA >= 3.5),107,4.47,86,21
+1.0,1.0 (Grade B: 3.0 - 3.49),269,11.25,215,54
+2.0,2.0 (Grade C: 2.5 - 2.99),391,16.35,313,78
+3.0,3.0 (Grade D: 2.0 - 2.49),414,17.31,331,83
+4.0,4.0 (Grade F: GPA < 2.0),1211,50.63,968,243

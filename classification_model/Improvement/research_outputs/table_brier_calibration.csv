@@ -1,0 +1,7 @@
+Algoritma,Multiclass Brier Score,Rata-rata Confidence Maks (%)
+Gradient Boosting (GB),0.1712,87.79
+Random Forest (RF),0.2136,76.15
+Decision Tree (DT),0.4217,100.0
+Support Vector Machine (SVM),0.4445,74.18
+Logistic Regression (LR),0.4765,55.99
+K-Nearest Neighbors (KNN),0.8162,75.41

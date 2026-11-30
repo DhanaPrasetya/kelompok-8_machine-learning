@@ -1,0 +1,9 @@
+Class Name,Precision (%),Recall (%),F1 Score (%),Support
+0.0,90,43,58,21
+1.0,87,85,86,54
+2.0,88,94,91,78
+3.0,87,87,87,83
+4.0,94,97,96,243
+Accuracy,,91,,
+Macro Avg,89,81,83,479
+Weighted Avg,91,91,91,479
