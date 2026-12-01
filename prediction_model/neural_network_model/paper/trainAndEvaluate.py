@@ -48,6 +48,7 @@ nn_model = MLPRegressor(
     hidden_layer_sizes=(64, 32),
     activation="relu",
     solver="adam",
+    early_stopping=True,  
     max_iter=500,
     random_state=42,
 )
