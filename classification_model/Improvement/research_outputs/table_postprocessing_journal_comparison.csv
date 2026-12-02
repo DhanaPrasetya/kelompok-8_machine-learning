@@ -1,0 +1,7 @@
+Stage_raw,Algoritma,Accuracy (%)_raw,Precision (%)_raw,Recall (%)_raw,Weighted F1 (%)_raw,Macro F1 (%)_raw,ROC-AUC_raw,Recall Class 0 (%)_raw,Stage_post,Accuracy (%)_post,Precision (%)_post,Recall (%)_post,Weighted F1 (%)_post,Macro F1 (%)_post,ROC-AUC_post,Recall Class 0 (%)_post,Delta Accuracy (%),Delta Macro F1 (%),Delta Recall Class 0 (%),Delta Weighted F1 (%)
+Raw,Gradient Boosting (GB),91.44,91.42,91.44,91.08,84.78,0.939,47.62,Post-processed,91.23,91.06,91.23,90.89,84.27,0.939,47.62,-0.20999999999999375,-0.5100000000000051,0.0,-0.18999999999999773
+Raw,Random Forest (RF),91.02,90.97,91.02,90.61,83.44,0.947,42.86,Post-processed,89.14,89.5,89.14,89.17,80.28,0.947,57.14,-1.8799999999999955,-3.1599999999999966,14.280000000000001,-1.4399999999999977
+Raw,Decision Tree (DT),78.91,80.52,78.91,79.59,67.23,0.8607,33.33,Post-processed,78.91,80.52,78.91,79.59,67.23,0.8607,33.33,0.0,0.0,0.0,0.0
+Raw,Support Vector Machine (SVM),68.68,71.47,68.68,69.77,52.72,0.8977,23.81,Post-processed,67.85,71.11,67.85,69.27,51.46,0.8977,23.81,-0.8300000000000125,-1.259999999999998,0.0,-0.5
+Raw,Logistic Regression (LR),65.34,71.27,65.34,67.51,51.01,0.8898,38.1,Post-processed,61.59,69.65,61.59,64.2,44.87,0.8898,42.86,-3.75,-6.140000000000001,4.759999999999998,-3.3100000000000023
+Raw,K-Nearest Neighbors (KNN),43.63,57.73,43.63,47.95,33.38,0.739,19.05,Post-processed,42.38,57.9,42.38,46.97,32.89,0.739,28.57,-1.25,-0.490000000000002,9.52,-0.980000000000004

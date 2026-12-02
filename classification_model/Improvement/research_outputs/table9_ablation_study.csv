@@ -1,0 +1,4 @@
+Tahap Eksperimen,Accuracy (%),Macro-F1 (%),Weighted-F1 (%),Recall Class 0 (%),Quadratic Kappa (QWK),Ordinal MAE
+1. Baseline (Min-Max Only),92.07,85.85,91.73,47.62,0.8363,0.1712
+2. + SMOTENC Moderat & Tuning,92.28,86.3,91.93,47.62,0.8472,0.1628
+3. + Calibration & Weight Post-Proc,92.28,86.3,91.93,47.62,0.8472,0.1628

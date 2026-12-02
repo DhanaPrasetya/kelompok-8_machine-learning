@@ -1,7 +1,7 @@
 Algoritma,Acc Pra-Post (%),Acc Pasca-Post (%),Macro-F1 Pra (%),Macro-F1 Pasca (%),Recall C0 Pra (%),Recall C0 Pasca (%)
-Logistic Regression (LR),65.34,61.59,51.01,44.87,38.1,42.86
-Decision Tree (DT),78.91,78.91,67.23,67.23,33.33,33.33
-Random Forest (RF),91.02,89.14,83.44,80.28,42.86,57.14
-Gradient Boosting (GB),91.44,91.23,84.78,84.27,47.62,47.62
-K-Nearest Neighbors (KNN),43.63,42.38,33.38,32.89,19.05,28.57
-Support Vector Machine (SVM),68.68,67.85,52.72,51.46,23.81,23.81
+Logistic Regression (LR),69.31,68.27,49.88,47.69,33.33,33.33
+Decision Tree (DT),80.17,86.22,70.76,76.39,38.1,33.33
+Random Forest (RF),91.86,91.65,84.74,85.05,42.86,47.62
+Gradient Boosting (GB),92.28,92.28,86.3,86.3,47.62,47.62
+K-Nearest Neighbors (KNN),62.42,65.97,45.19,48.06,23.81,14.29
+Support Vector Machine (SVM),74.32,74.11,58.54,57.86,28.57,33.33
