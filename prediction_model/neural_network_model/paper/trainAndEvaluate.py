@@ -25,7 +25,7 @@ test_path = DATA_DIR / "test_data.csv"
 train_df = pd.read_csv(train_path)
 test_df = pd.read_csv(test_path)
 
-# Separate features (keeping all columns including StudentID and GradeClass as requested) and target
+# Separate features (keeping all columns including StudentID and GradeClass) and target
 X_train = train_df.drop(columns=["GPA"])
 y_train = train_df["GPA"]
 
